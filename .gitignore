@@ -1,0 +1,14 @@
+# WinScopeIDE-C compiler output and local state
+/Debug/
+/Output/
+/System/*.var
+*.cod
+*.cof
+*.lst
+*.map
+*.rep
+*.s19
+*.bak
+.vscode/
+Thumbs.db
+Desktop.ini
